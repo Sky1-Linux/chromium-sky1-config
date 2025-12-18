@@ -1,0 +1,6 @@
+chromium-sky1-config (1.0.0-1) unstable; urgency=medium
+
+  * Initial release
+  * Configure Chromium for V4L2-M2M hardware video decoding on Sky1
+
+ -- Entrpi <entrpi@proton.me>  Wed, 18 Dec 2025 17:00:00 +1100

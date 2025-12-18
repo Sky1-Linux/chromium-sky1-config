@@ -1,0 +1,16 @@
+Source: chromium-sky1-config
+Section: web
+Priority: optional
+Maintainer: Entrpi <entrpi@proton.me>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://github.com/Sky1-Linux/chromium-sky1-config
+
+Package: chromium-sky1-config
+Architecture: all
+Depends: ${misc:Depends}, chromium
+Description: Sky1 Linux Chromium hardware video decoding configuration
+ Configures Chromium to use V4L2-M2M (stateful) hardware video decoding
+ on Sky1 Linux systems with CIX Sky1 SoC VPU.
+ .
+ Enables hardware acceleration for VP9, AV1, H264, and HEVC codecs.
