@@ -1,0 +1,10 @@
+# Debian build artifacts
+debian/.debhelper/
+debian/tmp/
+debian/files
+debian/*.substvars
+debian/debhelper-build-stamp
+debian/chromium-sky1-config/
+*.deb
+*.buildinfo
+*.changes
