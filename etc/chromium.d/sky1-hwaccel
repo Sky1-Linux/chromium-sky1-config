@@ -1,7 +1,7 @@
 # Sky1 Linux Chromium V4L2-M2M (stateful) hardware video decoding config
 # Enables hardware decoding for VP9, AV1, H264, HEVC via V4L2 stateful API
 
-export CHROMIUM_FLAGS="$CHROMIUM_FLAGS --enable-features=AcceleratedVideoDecoder,AcceleratedVideoDecodeLinuxGL,V4L2VideoDecoder,UseOzonePlatform"
+export CHROMIUM_FLAGS="$CHROMIUM_FLAGS --enable-features=AcceleratedVideoDecoder,AcceleratedVideoDecodeLinuxGL,V4L2VideoDecoder,UseOzonePlatform,ChromeOSHWAV1Decoder"
 export CHROMIUM_FLAGS="$CHROMIUM_FLAGS --ozone-platform=wayland"
 export CHROMIUM_FLAGS="$CHROMIUM_FLAGS --ignore-gpu-blocklist"
 export CHROMIUM_FLAGS="$CHROMIUM_FLAGS --disable-gpu-driver-bug-workarounds"
